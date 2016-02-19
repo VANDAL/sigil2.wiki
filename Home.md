@@ -9,10 +9,10 @@ This wiki is a starting point for users interested in developing analysis tools 
 ## Available instrumentation frontends
 | BI tool         | Version Support  |
 | --------------- | ---------------- |
-| Valgrind        | 3.11.0           |
-| DynamoRIO       | planned          |
-| Contech         | planned          |
-| GPU Ocelot      | exploratory      |
+| [Valgrind]      | 3.11.0           |
+| [DynamoRIO]     | planned          |
+| [Contech]       | planned          |
+| [GPU Ocelot]    | exploratory      |
 
 
 ## Application Support Matrix
