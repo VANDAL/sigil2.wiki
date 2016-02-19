@@ -1,6 +1,7 @@
 Welcome to the Sigil2 wiki!
+Sigil2 comes from Drexel University's **VLSI & Architecture Lab**, headed by Dr. Baris Taskin and in collaboration with Dr. Mark Hempstead.
 
-The goal of Sigil2 is modular application analysis.  It was formed from the need to support multiple projects that study application traces, aimed at data-driven architecture design. This has included [early hardware acceleration co-design][sigil1], as well as [uncore design space exploration with multi-threaded workloads][synchrotrace].   
+The goal of Sigil2 is modular application analysis.  It was formed from the need to support multiple projects that study application traces, aimed at data-driven architecture design. This has included early hardware acceleration co-design \[[1]\], as well as uncore design space exploration with multi-threaded workloads \[[2]\].   
 
 Sigil2 is not interested in instrumenting the behavior of an application, but instead aims to classify events in the application and present those events for further analysis. In this way, Sigil2 does not require that each researcher have an in depth understanding of the binary instrumentation tools. Instead the users only require a basic knowledge of programming (Sigil2 is written in C++ except when it needs to interface with instrumentation tools).
 
@@ -27,8 +28,8 @@ Application libraries and paradigms listed as unsupported are being looked at, c
 | OpenCL          | unsupported      |
 | CUDA            | unsupported      |
 
-[Sigil1]: http://dpac.ece.drexel.edu/current-research-projects/sigil/
-[SynchroTrace]: http://ece.drexel.edu/faculty/taskin/wiki/vlsilab/index.php/SynchroTrace
+[1]: http://dpac.ece.drexel.edu/current-research-projects/sigil/
+[2]: http://ece.drexel.edu/faculty/taskin/wiki/vlsilab/index.php/SynchroTrace
 [Valgrind]: http://valgrind.org/
 [DynamoRIO]: https://github.com/DynamoRIO/dynamorio
 [Contech]: http://dl.acm.org/citation.cfm?id=2776893
