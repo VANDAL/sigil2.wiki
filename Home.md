@@ -1,5 +1,5 @@
 Welcome to the Sigil2 wiki!
-Sigil2 comes from Drexel University's **VLSI & Architecture Lab**, headed by Dr. Baris Taskin and in collaboration with Dr. Mark Hempstead.
+Sigil2 comes from Drexel University's **VLSI & Architecture Lab**, headed by **Dr. Baris Taskin** and in collaboration with **Dr. Mark Hempstead**.
 
 The goal of Sigil2 is modular application analysis.  It was formed from the need to support multiple projects that study application traces, aimed at data-driven architecture design. This has included early hardware acceleration co-design \[[1]\], as well as uncore design space exploration with multi-threaded workloads \[[2]\].   
 
