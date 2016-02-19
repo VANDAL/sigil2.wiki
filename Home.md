@@ -31,6 +31,6 @@ Application libraries and paradigms listed as unsupported are being looked at, c
 [1]: http://dpac.ece.drexel.edu/current-research-projects/sigil/
 [2]: http://ece.drexel.edu/faculty/taskin/wiki/vlsilab/index.php/SynchroTrace
 [Valgrind]: http://valgrind.org/
-[DynamoRIO]: https://github.com/DynamoRIO/dynamorio
-[Contech]: http://dl.acm.org/citation.cfm?id=2776893
+[DynamoRIO]: http://www.dynamorio.org/
+[Contech]: https://github.com/bprail/contech
 [GPU Ocelot]: http://gpuocelot.gatech.edu/
