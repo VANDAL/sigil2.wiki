@@ -17,16 +17,7 @@ This wiki is a starting point for users interested in developing analysis tools 
 
 
 ### Application Support
-Application libraries and paradigms listed as unsupported are being looked at, currently. Priority is based on user and research interest. 
- 
-| Thread Library  | Support          |
-| --------------- | ---------------- |
-| pthread         | partial support  |
-| openMP          | partial support  |
-| MPI             | unsupported      |
-| cilk plus       | unsupported      |
-| OpenCL          | unsupported      |
-| CUDA            | unsupported      |
+Application libraries and paradigms are supported on a per-frontend basis. See the wiki page for each instrumentation frontend.
 
 [1]: http://dpac.ece.drexel.edu/current-research-projects/sigil/
 [2]: http://ece.drexel.edu/faculty/taskin/wiki/vlsilab/index.php/SynchroTrace
