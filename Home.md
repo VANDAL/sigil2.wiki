@@ -7,7 +7,7 @@ Sigil2 is not interested in instrumenting the behavior of an application, but in
 
 This wiki is a starting point for users interested in developing analysis tools with Sigil2, and for users interested in extending Sigil2 support.
 
-## Available instrumentation frontends
+### Available Instrumentation Frontends
 | BI tool         | Version Support  |
 | --------------- | ---------------- |
 | [Valgrind]      | 3.11.0           |
@@ -16,7 +16,7 @@ This wiki is a starting point for users interested in developing analysis tools 
 | [GPU Ocelot]    | exploratory      |
 
 
-## Application Support Matrix
+### Application Support
 Application libraries and paradigms listed as unsupported are being looked at, currently. Priority is based on user and research interest. 
  
 | Thread Library  | Support          |
