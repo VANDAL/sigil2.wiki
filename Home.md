@@ -37,5 +37,5 @@ The initial incarnation of [Sigil](https://github.com/snilakan/Sigil) was develo
 [3]: http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7372593
 [Valgrind]: http://valgrind.org/
 [DynamoRIO]: http://www.dynamorio.org/
-[Contech]: https://github.com/bprail/contech
+[Contech]: http://bprail.github.io/contech/
 [GPU Ocelot]: http://gpuocelot.gatech.edu/
