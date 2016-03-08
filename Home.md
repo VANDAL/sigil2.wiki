@@ -20,7 +20,7 @@ This wiki is a starting point for users interested in developing analysis tools 
 Application libraries and paradigms are supported on a per-frontend basis. See the wiki page for each instrumentation frontend.
 
 ### Why call it: Sigil2?
-The initial incarnation of [Sigil](https://github.com/snilakan/Sigil) was developed by **Dr. Siddharth Nilakantan** for his research into software-hardware co-design \[[1]\]. He named it after Sigil, [a city in Planescape: Torment](http://torment.wikia.com/wiki/Sigil).  He also pronounced it "sih-gull". The current maintainer and developer of Sigil2, Michael Lui, has kept the name and pronunciation for historical purposes. However, all of the underlying code and infrastructure has been rewritten and enhanced.
+The initial incarnation of [Sigil](https://github.com/snilakan/Sigil) was developed by **Dr. Siddharth Nilakantan** for his research into software-hardware co-design \[[1]\]. He named it after Sigil, [a city in Planescape: Torment](http://torment.wikia.com/wiki/Sigil).  He also pronounced it "sih-gull". The current maintainer and developer of Sigil2, [Michael Lui](https://github.com/mdlui), has kept the name and pronunciation for historical purposes. However, all of the underlying code and infrastructure has been rewritten and enhanced.
 
 
  *** 
